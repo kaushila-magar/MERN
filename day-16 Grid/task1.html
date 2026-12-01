@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            border: 2px solid black;
+            padding: 20px;
+            }
+           .row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .total {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+       button {
+            background-color: orange;
+           
+        }
+         p{
+                align-items: center;
+            display: flex;  
+            gap: 10px;
+            justify-content: center;
+            }
+           
+
+        .price {
+            color: orange;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Order Summary</h2>
+        <div class="row">
+            <p>Subtotal</p>
+            <b>Rs.2400</b>
+        </div>
+        <div class="row">
+            <p>Deliver Fee</p>
+            <p>rs.100</p>
+        </div>
+        <div class="total">
+            <p>Total</p>
+            <p class="price">Rs.2500</p>
+        </div>
+          <button>proceed to checkout</button>
+            <p><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-left preview-icon"><path d="M6 8L2 12L6 16"/><path d="M2 12H22"/></svg>continue shopping</p>
+</div>
+
+    </div>
+    </div>
+</body>
+
+</html>
