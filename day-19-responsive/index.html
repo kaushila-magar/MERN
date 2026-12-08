@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive design in css</title>
+    <style>
+        .container {
+            height: 100vh;
+            background-color: red;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            background-color: black;
+            height: 100px;
+            width: 250px;
+        }
+
+        /* media query*/
+        /* 
+        500px-mobile view
+        800px-tablet view
+        1000px-desktop view */
+
+        @media (max-width:800px) {
+            .container {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width:500px) {
+            .container {
+                background-color: green;
+                display: grid;
+                grid-template-columns: 1fr;
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+    <!-- responsive design-adjustment of website according to the screen size -->
+    <div class="container">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+</body>
+
+</html>

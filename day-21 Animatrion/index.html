@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        .box{
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            border-radius: 50%;
+            /* animation-name: hello;
+            animation-duration:2s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-direction: alternate; */
+            /* transform: translateX(500px);
+            transition: all 1s ease-in-out; */
+            /* from-initial state */
+            /* to-final destination */
+            animation: hello 2s linear infinite alternate;
+        }
+        @keyframes hello {
+            from{
+
+            }
+            to{
+                transform: translateX(400px);
+                rotate: 360deg;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

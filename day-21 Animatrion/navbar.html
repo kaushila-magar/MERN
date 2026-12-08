@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated navbar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background-color: aqua;
+            padding: 20px;
+            animation: Kaushila 0.8s ease-in;
+        }
+
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        li {
+            list-style-type: none;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        .box {
+            height: 100px;
+            width: 100px;
+            background-color: blue;
+            margin-top: 20px;
+            animation: box o.9s 1s ease-in;
+        }
+
+        @keyframes box {
+            from {
+                transform: translatex(-200px);
+                opacity: 0;
+            }
+
+            to {
+                /* transform: translatex(0px);
+                opacity: 1; */
+            }
+
+        }
+
+        @keyframes Kaushila {
+            from {
+                transform: translateY(70px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0px);
+                opacity: 1;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Logo</div>
+        <ul>
+            <li>home</li>
+            <li>home</li>
+            <li>home</li>
+        </ul>
+    </nav>
+    <div class="box"></div>
+</body>
+
+</html>

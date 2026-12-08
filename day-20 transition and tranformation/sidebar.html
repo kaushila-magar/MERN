@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar using the transition</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .sidebar {
+            background-color: aqua;
+            height: 100vh;
+            width: 100px;
+            padding: 10px;
+            transform: translateX(-200px);
+            transition: all 1s ease-in-out;
+
+        }
+
+        li {
+            list-style-type: none;
+            margin-top: 5px;
+        }
+
+        #close {
+            color: red;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+
+        #checkbox {
+            /* display: none; */
+        }
+
+        #checkbox:checked~.sidebar {
+            transform: translateX(0px);
+        }
+
+        #checkbox:checked~label {
+            /* display: none; */
+        }
+    </style>
+</head>
+
+<body>
+    <label for="first">firstname</label>
+    <input type="text" id="first">
+    <label for="first">hello</label>
+
+    <div class="container">
+        <input type="checkbox" id="checkbox">
+        <label for="checkbox"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-table-of-contents preview-icon">
+                <path d="M16 5H3" />
+                <path d="M16 12H3" />
+                <path d="M16 19H3" />
+                <path d="M21 5h.01" />
+                <path d="M21 12h.01" />
+                <path d="M21 19h.01" />
+            </svg></label>
+
+        <div class="sidebar">
+            <ul>
+                <label for="checkbox"><label>
+                        <li id="close">X</li>
+                    </label>
+                </label>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>
+<!-- 1.   make the checkbox clickable while hamburger is clicked
+
+2. If checkbox is clicked then show the sidebar 
+
+
+3.Click the X to close the sidebar -->

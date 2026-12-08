@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>netflix clone</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      color: white;
+    }
+    .container{
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      /* grid-template-columns:1fr 1fr 1fr 1fr */
+      /*  grid-template-columns: repeat(4,1fr);=short cut */
+    }
+
+    .bg {
+      background-image: url("/bg\ image.jpg");
+      /* background-color: aqua; */
+      height: 94vh;
+      padding: 20px;
+      position: relative;
+    }
+
+    .bg button {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 80%;
+    }
+
+    .text {
+      width: 60%;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      line-height: 50px;
+    }
+
+    h3 {
+      font-size: 22px;
+    }
+
+    form input {
+      padding: 20px;
+      border-radius: 10px;
+      border: 2px solid black;
+      color: black;
+      font-size: 22px;
+      width: 90%;
+      background-color: rgb(253, 253, 253, 0.4);
+    }
+
+    form {
+      width: 50%;
+      display: flex;
+      gap: 5px;
+      margin-top: 10px;
+    }
+
+    .form button {
+      background-color: red;
+      font-size: 22px;
+      padding: 20px 50px;
+      width: 50%;
+    }
+
+    .black {
+      height: 100vh;
+      background-color: black;
+      position: absolute;
+      inset: 0;
+      opacity: 0.6;
+    }
+
+    nav,
+    .content,
+    .form {
+      position: relative;
+      z-index: 10;
+    }
+
+
+    .card-section {
+      margin-top: 20px;
+      display: flex;
+      gap: 10px;
+      border: 2px solid red;
+      overflow-x: scroll;
+
+    }
+
+    .card-section::-webkit-scrollbar {
+      display: none;
+    }
+
+    .card {
+      position: relative;
+    }
+
+    img {
+      border-radius: 10px;
+    }
+
+    .number {
+      font-size: 6rem;
+      font-weight: bold;
+      position: absolute;
+      bottom: 30px;
+      -webkit-text-stroke: 2px white;
+      /* left: -25px; */
+    }
+  .part{
+    color: white;
+    background-color: navy;
+  }
+  </style>
+</head>
+
+<body>
+  <div class="main-container">
+    <section class="bg">
+      <div class="black"></div>
+      <nav>
+        <img src="/netflix logo.svg" alt="" height="40" />
+
+        <button>Sign In</button>
+      </nav>
+
+      <div class="content">
+        <div class="text">
+          <h1>Unlimited movies, TV shows, and more</h1>
+          <h3>Starts at USD 2.99. Cancel anytime.</h3>
+
+          <p>
+            Ready to watch? Enter your email to create or restart your
+            membership.
+          </p>
+        </div>
+
+        <form class="form">
+          <input type="text" />
+          <button>Get Started</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="card-section">
+      <div class="card">
+        <img src="/flex box.webp" alt="" />
+
+        <div class="number">1</div>
+      </div>
+      <div class="card">
+        <img src="/flex image.webp" alt="" />
+
+        <div class="number">2</div>
+      </div>
+      <div class="card">
+        <img src="/flex box.webp" alt="" />
+
+        <div class="number">3</div>
+      </div>
+      <div class="card">
+        <img src="/bg image.webp" alt="" />
+
+      </section>
+         
+      <section> class="Card-part">
+        <div class="part">
+          <p>More Reasons to Join</p>
+          <h2>Enjoy on your TV</h2>
+          <P>Watch on Smart TVs, Playstation, Xbox, Choromecast, Apple TV, Blu-ray players, and more</P>
+        </div>
+      </div>
+    </section>
+
+    <section> class="fourth-part">
+      <div class="part">
+        <p>Download your shows to watch offline</p>
+        <p>save your favourites easily and always have something to watch</p>
+      </div>
+
+    </section>
+       
+      <section> class="fifth-part">
+        <div class="part">
+          <p>watch everywhere</p>
+        <p>stream unlimited movies and tv shows on your ohone tablet ;aptop and tv.</p>
+        </div>
+
+           
+      <section> class="sixth-part">
+        <div class="part">
+          <p>create profiles foe kids</p>
+          <p>send kids on adventures with their favourite characters in a space made just for them-free with your membership</p>
+        </div>
+
+           
+      <section> class="seventh-part">
+        <div class="part">
+          <p>More Reasons to Join</p>
+          <h1>Enjoy on your TV</h1>
+          <P>Watch on Smart TVs, Playstation, Xbox, Choromecast, Apple TV, Blu-ray players, and more</P>
+        </div>
+  </div>
+</body>
+
+</html>
