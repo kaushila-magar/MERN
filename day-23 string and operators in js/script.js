@@ -1,0 +1,62 @@
+
+// //cd day-23
+// //cd ..-back janualai
+// //dir-directory vitrako folders hernulai
+// //terminal command
+// //node -v-version check garnulai
+
+
+// console.log("string in js")
+// console.log("hello")
+
+
+// let a = "ram"
+// let b = "thapa"
+// let age = 10
+// let game = "football"
+// // console.log("my first name is",a,"and my last name is",b,",c"and i like to play game",game)
+
+//     //template literal
+//     console.log(`hello thisnis also a string ${age}
+//         ajshh${game}`)
+
+//         //indexing in string
+//         // let c = "hello world"
+//         // console.log(c[5])
+//         // console.log(c[8])
+
+//         //string methods
+//         let d ="hello world"
+//         console.log(d.toUpperCase())
+//         console.log(d.toLowerCase())
+//         console.log (d.includes("j"))
+//         console.log(d.indexOf("r"))
+//          console.log(d.indexOf("R"))
+//          console.log (d.length)
+//          console.log(d.replace("h","s"))
+//          console.log(d.replace("l","s"))
+//          console.log(d.replaceAll("l","s"))
+//          console.log(d)
+//          console.log(d.startsWith("h"))
+//          console.log(d.endsWith("d"))
+//          console.log(d.slice(0,4))
+//          console.log(d.slice(2,7))
+//          console.log(d.split(" "))
+//          console.log(d.split("o"))
+//          console.log(d.split("h"))
+
+let token = "bearer token"
+//console.log(token)
+console.log(token.split(" ")[1])
+console.log(token.split(" ")[0])
+
+
+//    e=[1,2,3,4,5]
+//    console.log(e.join("and"))//join chai array ma perform hunxa
+
+
+console.log(token.split(" ").reverse().join(" "))
+
+console.log(token.split("").reverse().join(" "))
+
+console.log(z.trim())//extra space hatauxa
