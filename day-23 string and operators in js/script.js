@@ -60,3 +60,17 @@ console.log(token.split(" ").reverse().join(" "))
 console.log(token.split("").reverse().join(" "))
 
 console.log(z.trim())//extra space hatauxa
+
+
+
+
+// +-> it denoted about concatination and addition
+// where concatination helps to join any two strings and addition helps to add any two valuea and number.eg:
+// "1"+"1"
+// '11'
+
+
+
+// -  ->it only denotes subtraction that means either  there is number or string it subtract the value
+
+// 
