@@ -110,19 +110,19 @@ console.log("operators in js")
     // a-- post decrement
     // ++a pre increment
     // --a pre decrement
-    let a = 5
+    // let a = 5
     // console.log(a)
     // console.log(++a)
     //++a->pre helps to increses the value by one before print.
     //a++ -> post increment print the first and then increses the value of a by 1
-       console.log(a++)//5
-       //a=5+1
-    console.log(a)
+//        console.log(a++)//5
+//        //a=5+1
+//     console.log(a)
 
-    let b = 10
-    b++
-    console.log(b)
+//     let b = 10
+//     b++
+//     console.log(b)
 
-let x = 5
-let y = x--
-console.log(x,y)
+// let x = 5
+// let y = x--
+// console.log(x,y)

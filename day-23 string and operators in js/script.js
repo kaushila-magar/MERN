@@ -62,15 +62,41 @@ console.log(token.split("").reverse().join(" "))
 console.log(z.trim())//extra space hatauxa
 
 
-
-
-// +-> it denoted about concatination and addition
-// where concatination helps to join any two strings and addition helps to add any two valuea and number.eg:
 // "1"+"1"
 // '11'
+// 1 +"1"
+// '11'
+// 3+"1"
+// '31'
+// 3-"1"
+// 2
+// 3-1
+// 2
+// 3-"1"
+// 2
+// 3-"-1"
+// 4
+// 3+"-1"
+// '3-1'
 
 
+// + -> it donotes about concatination and addition.
+    // where, concatination helps to join any two strings and addition helps to add any two values/number. eg:
+    // "1"+"1"
+// '11'
+// 1 +"1"
+// '11'
+// 3+"1"
+// '31'
 
-// -  ->it only denotes subtraction that means either  there is number or string it subtract the value
+// from here we can see, if the operation contains any string then the '+' perform the concatination otherwise addition.
 
-// 
+// - -> it only denotes subtraction that means either there is number or string it subtract the value eg:
+// 3-1
+// 2
+// 3-"1"
+// 2
+// 3-"-1"
+// 4
+
+
